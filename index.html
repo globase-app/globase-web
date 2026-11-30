@@ -1498,6 +1498,92 @@
     max-width: 560px;
   }
 }
+    /* =========================
+   Partners
+========================= */
+
+.partners {
+  padding: 85px 0;
+  background: var(--white);
+  border-bottom: 1px solid var(--line);
+  scroll-margin-top: 76px;
+}
+
+.partners-intro {
+  max-width: 760px;
+  margin-bottom: 36px;
+}
+
+.partners-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.partner-card {
+  padding: 32px;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: var(--white);
+}
+
+.partner-card h3 {
+  color: var(--teal);
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.partner-card p {
+  color: #60646a;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.partners-action p {
+  color: #60646a;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 22px;
+}
+
+#contact {
+  scroll-margin-top: 76px;
+}
+
+@media (max-width: 900px) {
+  .partners {
+    padding: 70px 0;
+  }
+
+  .partners-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .partner-card {
+    padding: 26px;
+  }
+
+  .partner-card h3 {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 560px) {
+  .partners {
+    padding: 65px 0;
+    scroll-margin-top: 68px;
+  }
+
+  .partner-card {
+    padding: 24px;
+  }
+
+  #contact {
+    scroll-margin-top: 68px;
+  }
+}
   </style>
 </head>
 
@@ -1538,10 +1624,13 @@
           Vision
         </a>
 
-        <a href="#contact">
-          Contact
-        </a>
+       <a href="#partners">
+  Partners
+</a>
 
+<a href="#contact">
+  Contact
+</a>
         <a
           class="nav-download"
           href="https://apps.apple.com/jp/app/globase/id6755428184"
@@ -1624,9 +1713,13 @@
         Vision
       </a>
 
-      <a href="#contact">
-        Contact
-      </a>
+      <a href="#partners">
+  Partners
+</a>
+
+<a href="#contact">
+  Contact
+</a>
 
     </div>
 
@@ -2298,7 +2391,67 @@
       </div>
 
     </section>
+<section class="partners" id="partners">
 
+  <div class="container">
+
+    <div class="partners-intro">
+
+      <div class="section-kicker">
+        PARTNERS
+      </div>
+
+      <h2 class="section-title">
+        メーカー・店舗の皆様へ
+      </h2>
+
+      <p class="section-text">
+        Globaseでは、グローブ選びの環境づくりに
+        ご協力いただけるメーカー様・店舗様を募集しています。
+      </p>
+
+    </div>
+
+    <div class="partners-grid">
+
+      <div class="partner-card">
+
+        <h3>メーカーの皆様</h3>
+
+        <p>
+          製品情報・オーダー情報などの掲載
+        </p>
+
+      </div>
+
+      <div class="partner-card">
+
+        <h3>店舗の皆様</h3>
+
+        <p>
+          店舗情報・販売・型付け・修理などの掲載
+        </p>
+
+      </div>
+
+    </div>
+
+    <div class="partners-action">
+
+      <p>
+        掲載をご希望の方は、メールまたはInstagramより
+        お気軽にご相談ください。
+      </p>
+
+      <a class="primary-button" href="#contact">
+        掲載について相談する ↓
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
     <section
       class="contact"
       id="contact"
